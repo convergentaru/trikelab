@@ -1,0 +1,80 @@
+{
+  "unladen_no_rider": {
+    "total_mass_kg": 75.0,
+    "cog_x_m": 0.0,
+    "cog_y_m": 0.853,
+    "cog_z_m": 0.422,
+    "front_load_share": 0.474,
+    "rear_load_share": 0.526,
+    "lateral_critical_angle_deg": 23.1,
+    "lateral_critical_accel_g": 0.43,
+    "max_speed_10m_radius_kmh": 23.3,
+    "braking_distance_15kmh_m": 2.89,
+    "pitchover_decel_g": 2.24
+  },
+  "rider_only": {
+    "total_mass_kg": 155.0,
+    "cog_x_m": 0.0,
+    "cog_y_m": 0.567,
+    "cog_z_m": 0.695,
+    "front_load_share": 0.315,
+    "rear_load_share": 0.685,
+    "lateral_critical_angle_deg": 9.8,
+    "lateral_critical_accel_g": 0.17,
+    "max_speed_10m_radius_kmh": 14.8,
+    "braking_distance_15kmh_m": 2.89,
+    "pitchover_decel_g": 1.77
+  },
+  "rider_plus_60kg_cargo": {
+    "total_mass_kg": 215.0,
+    "cog_x_m": 0.0,
+    "cog_y_m": 0.856,
+    "cog_z_m": 0.696,
+    "front_load_share": 0.475,
+    "rear_load_share": 0.525,
+    "lateral_critical_angle_deg": 14.6,
+    "lateral_critical_accel_g": 0.26,
+    "max_speed_10m_radius_kmh": 18.2,
+    "braking_distance_15kmh_m": 2.89,
+    "pitchover_decel_g": 1.36
+  },
+  "rider_plus_150kg_cargo": {
+    "total_mass_kg": 305.0,
+    "cog_x_m": 0.0,
+    "cog_y_m": 1.075,
+    "cog_z_m": 0.697,
+    "front_load_share": 0.597,
+    "rear_load_share": 0.403,
+    "lateral_critical_angle_deg": 18.1,
+    "lateral_critical_accel_g": 0.33,
+    "max_speed_10m_radius_kmh": 20.4,
+    "braking_distance_15kmh_m": 2.89,
+    "pitchover_decel_g": 1.04
+  },
+  "improved_layout_rider_plus_60kg": {
+    "total_mass_kg": 215.0,
+    "cog_x_m": 0.0,
+    "cog_y_m": 1.069,
+    "cog_z_m": 0.657,
+    "front_load_share": 0.562,
+    "rear_load_share": 0.438,
+    "lateral_critical_angle_deg": 20.5,
+    "lateral_critical_accel_g": 0.37,
+    "max_speed_10m_radius_kmh": 21.8,
+    "braking_distance_15kmh_m": 2.89,
+    "pitchover_decel_g": 1.26
+  },
+  "improved_layout_rider_only": {
+    "total_mass_kg": 155.0,
+    "cog_x_m": 0.0,
+    "cog_y_m": 0.863,
+    "cog_z_m": 0.641,
+    "front_load_share": 0.454,
+    "rear_load_share": 0.546,
+    "lateral_critical_angle_deg": 17.2,
+    "lateral_critical_accel_g": 0.31,
+    "max_speed_10m_radius_kmh": 19.9,
+    "braking_distance_15kmh_m": 2.89,
+    "pitchover_decel_g": 1.62
+  }
+}
