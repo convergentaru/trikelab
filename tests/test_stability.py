@@ -35,3 +35,11 @@ def test_exports_written():
         assert (ROOT / "exports" / name).exists(), name
     assert (ROOT / "exports" / "cargo_trike.stl").stat().st_size > 10000
     assert (ROOT / "exports" / "cargo_trike_iso.png").stat().st_size > 5000
+
+
+def test_scad_uses_improved_layout():
+    scad = (ROOT / "cad" / "cargo_trike.scad").read_text(encoding="utf-8")
+    assert "wheelbase = 1900" in scad
+    assert "track = 900" in scad
+    assert "seat_y = 700" in scad
+    assert "cargo_start = 850" in scad
